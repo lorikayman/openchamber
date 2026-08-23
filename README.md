@@ -34,12 +34,12 @@ No single existing framework covers all of: a worldbuilding-specific content mod
 
 | | SaaS worldbuilders (World Anvil, Campfire) | Site generators / docs frameworks (Hugo, Jekyll, MkDocs, Docusaurus) | PKM vaults (Obsidian, Logseq) | Narrative scripting (Yarn Spinner, Ink, Twine) | **OpenChamber** |
 |---|---|---|---|---|---|
-| Corpus is plain markdown in git | no -- cloud service with proprietary data model | yes | yes | partial -- text files, but compiled formats | yes |
-| Readable with zero tooling | no -- requires the platform UI | no -- build step required | mostly -- `[[wikilinks]]` are editor-specific | no -- compiler/toolchain required | yes -- any markdown editor |
-| Standard relative links only | n/a | yes | no | n/a | yes, by conformance rule |
+| Corpus is plain markdown in git | x -- cloud service with proprietary data model | ✅ | ✅ | partial -- text files, but compiled formats | ✅ |
+| Readable with zero tooling | x -- requires the platform UI | x -- build step required | mostly -- `[[wikilinks]]` are editor-specific | x -- compiler/toolchain required | ✅ -- any markdown editor |
+| Standard relative links only | n/a | ✅ | x | n/a | ✅, by conformance rule |
 | Canon vs. working material separation | partial (draft flags) | by convention only | by convention only | n/a | structural (planes + suffixes) |
 | Publishing boundary in the model | platform-level | build configuration | none | n/a | plane filter at distribution time |
-| Agent-consumable as-is | no -- API/proprietary format | yes, but post-build | partial | no | yes, by design |
+| Agent-consumable as-is | x -- API/proprietary format | ✅, but post-build | partial | x | ✅, by design |
 
 **SaaS worldbuilders (World Anvil, Campfire).** Get domain structure right: typed entities, relationships, collaboration. But the corpus lives in a cloud service with its own data model and UI; you cannot `git clone` the setting or hand it to an agent as plain files. You cannot read the corpus without the platform -- the platform *is* the tooling.
 
